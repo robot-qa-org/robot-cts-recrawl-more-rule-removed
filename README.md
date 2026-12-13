@@ -1,2 +1,3 @@
-# robot-cts-recrawl-more-rule-removed
-Robot CTS GitHub connector fixtures
+# Recrawl-more fixture
+
+Baseline file of a 12.recrawl_more case.
